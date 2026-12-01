@@ -80,3 +80,9 @@ a:hover {
     font-size: .9rem;
     color: var(--text-gray);
 }
+
+.image-wall {
+    margin: 8px;
+    border: 2px solid var(--primary-color);
+    height: 300px;
+}

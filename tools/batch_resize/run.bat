@@ -1,0 +1,1 @@
+python shrink2jpg.py ./input ./output
